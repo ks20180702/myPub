@@ -1,0 +1,1 @@
+/usr/bin/cc   -rdynamic CMakeFiles/ser.dir/main.o CMakeFiles/ser.dir/src/myServer/sbin_server_init.o  -o ../bin/ser  -L/code/serverCreateKernel/sbin/code/lib  -L/usr/local/psqlodbc/lib -Wl,-rpath,/code/serverCreateKernel/sbin/code/lib:/usr/local/psqlodbc/lib /usr/local/psqlodbc/lib/psqlodbca.so -lpthread -lrt 

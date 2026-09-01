@@ -1,0 +1,3 @@
+/code/serverCreateKernel/sbin/code/build/CMakeFiles/rebuild_cache.dir
+/code/serverCreateKernel/sbin/code/build/CMakeFiles/ser.dir
+/code/serverCreateKernel/sbin/code/build/CMakeFiles/edit_cache.dir
